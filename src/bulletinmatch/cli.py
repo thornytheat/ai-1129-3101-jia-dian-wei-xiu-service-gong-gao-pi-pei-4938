@@ -2,8 +2,10 @@ import argparse
 import json
 import sys
 
-from .settings import TITLE,case_records,read_json,source_records
+from .settings import TITLE,case_records,inventory_records,parts_catalog,pending_workorders,read_json,source_records
 from .flow import replay,run_search,sample_case
+from .parts_issuance.ledger import IdempotencyBook, StockLedger
+from .parts_issuance.service import issue_batch, reissue
 from .workorder_intent.contracts import RequestError
 
 STAGES=('request','snapshot','recall','eligibility','ranking','audit')
@@ -24,7 +26,29 @@ def parser():
     assess=commands.add_parser('evaluate',help='与过滤后的关键词基线比较')
     assess.add_argument('--cutoff',type=int,default=5)
     assess.add_argument('--ledger',help='指定业务台账 JSON')
+    issue=commands.add_parser('issue',help='对待派工单批量裁决并签发备件')
+    issue.add_argument('--workorders',help='指定待派工单 JSON')
+    issue.add_argument('--catalog',help='指定备件目录 JSON')
+    issue.add_argument('--inventory',help='指定库存台账 JSON')
+    issue.add_argument('--ledger',help='指定业务台账 JSON')
+    retry=commands.add_parser('retry',help='对签发失败的工单重试（回放裁决，不重复扣库存）')
+    retry.add_argument('dispatch_id')
+    retry.add_argument('--workorders',help='指定待派工单 JSON')
+    retry.add_argument('--catalog',help='指定备件目录 JSON')
+    retry.add_argument('--inventory',help='指定库存台账 JSON')
+    retry.add_argument('--ledger',help='指定业务台账 JSON')
     return arguments
+
+
+def _issue_session(options):
+    dispatches=read_json(options.workorders) if options.workorders else pending_workorders()
+    catalog=parts_catalog(options.catalog)
+    inventory=inventory_records(options.inventory)
+    ledger=StockLedger(inventory['stock'],catalog)
+    book=IdempotencyBook()
+    report=issue_batch(dispatches,source_records(options.ledger),catalog,inventory,
+                       ledger=ledger,book=book)
+    return ledger,book,report
 
 
 def execute(options):
@@ -33,6 +57,16 @@ def execute(options):
     source=source_records(options.ledger)
     if options.command=='evaluate':
         return replay(case_records(),source,options.cutoff)
+    if options.command=='issue':
+        _,_,report=_issue_session(options)
+        return report
+    if options.command=='retry':
+        ledger,book,report=_issue_session(options)
+        before=ledger.movement_receipt()
+        decision=reissue(options.dispatch_id,ledger,book)
+        after=ledger.movement_receipt()
+        return {'dispatch_id':options.dispatch_id,'replay':decision.as_receipt(),
+                'stock_unchanged':before==after,'movements':after}
     request=read_json(options.request) if options.command=='inspect' else sample_case(options.case)['request']
     return run_search(request,source).stage(options.stage)
 

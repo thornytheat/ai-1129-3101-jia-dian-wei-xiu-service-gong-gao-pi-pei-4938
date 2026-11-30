@@ -12,6 +12,7 @@
 | M4 | serial_coverage | 业务硬约束与裁决理由 | `src/bulletinmatch/serial_coverage/rules.py` | `tests/test_serial_coverage.py` |
 | M5 | remedy_priority | 业务价值重排和结果摘要 | `src/bulletinmatch/remedy_priority/scoring.py` | `tests/test_remedy_priority.py` |
 | M6 | service_review | 批内守恒、基线对比与结果复核 | `src/bulletinmatch/service_review/metrics.py` | `tests/test_service_review.py` |
+| M7 | parts_issuance | 核验公告备件包、紧急裁决与库存签发 | `src/bulletinmatch/parts_issuance/service.py` | `tests/test_parts_issuance.py`、`tests/test_parts_api.py`、`tests/test_parts_cli.py` |
 
 ## 风险与验证
 
@@ -24,3 +25,7 @@
 | TRAP-50 | 把关键词与业务原始得分直接相加 | `src/bulletinmatch/fault_signature/matching.py` | `tests/test_fault_signature.py::test_rank_fusion_is_scale_invariant` |
 | TRAP-43 | 无正例单据评估除零 | `src/bulletinmatch/service_review/metrics.py` | `tests/test_service_review.py::test_empty_truth_kept_as_separate_slice` |
 | TRAP-53 | 回放顺序改变单据得分 | `src/bulletinmatch/service_review/metrics.py` | `tests/test_service_review.py::test_batch_does_not_change_short_request` |
+| TRAP-61 | 未核验公告被当作领件依据 | `src/bulletinmatch/parts_issuance/verification.py` | `tests/test_parts_issuance.py::test_only_verified_bulletins_are_issued` |
+| TRAP-62 | 并发签发超扣、库存为负 | `src/bulletinmatch/parts_issuance/ledger.py` | `tests/test_parts_issuance.py::test_concurrent_issuance_never_oversells` |
+| TRAP-63 | 失败重试重复扣库存 | `src/bulletinmatch/parts_issuance/service.py` | `tests/test_parts_issuance.py::test_retry_does_not_deduct_inventory_twice` |
+| TRAP-64 | 缺件时部分扣减留下半套备件 | `src/bulletinmatch/parts_issuance/ledger.py` | `tests/test_parts_issuance.py::test_shortage_order_records_every_candidate_and_no_deduction` |

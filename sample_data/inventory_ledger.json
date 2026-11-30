@@ -1,0 +1,17 @@
+{
+  "schema": "inventory-ledger/v1",
+  "warehouse": "中心备件仓",
+  "as_of": "2026-11-29T11:00:00+08:00",
+  "stock": [
+    {"code": "P-101", "on_hand": 1},
+    {"code": "P-102", "on_hand": 2},
+    {"code": "P-201", "on_hand": 1},
+    {"code": "P-202", "on_hand": 1},
+    {"code": "P-301", "on_hand": 2},
+    {"code": "P-401", "on_hand": 1},
+    {"code": "P-501", "on_hand": 2},
+    {"code": "P-601", "on_hand": 1},
+    {"code": "P-801", "on_hand": 2},
+    {"code": "P-802", "on_hand": 4}
+  ]
+}

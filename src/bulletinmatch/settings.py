@@ -8,6 +8,9 @@ SCENARIO='型号序列窗、正负症状、修订公告替换'
 SAMPLE_DATA=Path(__file__).resolve().parents[2]/'sample_data'
 CATALOG_FILE=SAMPLE_DATA/'维修公告修订单.json'
 CASE_FILE=SAMPLE_DATA/'reference_requests.json'
+PARTS_CATALOG_FILE=SAMPLE_DATA/'spare_parts_catalog.json'
+INVENTORY_FILE=SAMPLE_DATA/'inventory_ledger.json'
+WORKORDER_FILE=SAMPLE_DATA/'pending_workorders.json'
 WORKBENCH=Path(__file__).resolve().parents[2]/'workbench'
 
 
@@ -31,4 +34,19 @@ def case_records():
     rows=read_json(CASE_FILE)
     if not isinstance(rows,list) or len({row['key'] for row in rows})!=len(rows):
         raise ValueError('样例编号重复或格式错误')
+    return rows
+
+
+def parts_catalog(path=None):
+    return read_json(path or PARTS_CATALOG_FILE)
+
+
+def inventory_records(path=None):
+    return read_json(path or INVENTORY_FILE)
+
+
+def pending_workorders(path=None):
+    rows=read_json(path or WORKORDER_FILE)
+    if not isinstance(rows,list):
+        raise ValueError('待派工单应为 JSON 列表')
     return rows

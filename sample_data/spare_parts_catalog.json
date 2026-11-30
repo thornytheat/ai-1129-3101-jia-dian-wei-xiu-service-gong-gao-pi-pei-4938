@@ -1,0 +1,63 @@
+{
+  "schema": "spare-parts-catalog/v1",
+  "as_of": "2026-11-29T11:00:00+08:00",
+  "parts": [
+    {"code": "P-101", "name": "排水叶轮组件", "unit": "套"},
+    {"code": "P-102", "name": "泵体密封垫", "unit": "片"},
+    {"code": "P-201", "name": "排水滤网", "unit": "个"},
+    {"code": "P-202", "name": "清洁耗材包", "unit": "包"},
+    {"code": "P-301", "name": "止回阀总成", "unit": "个"},
+    {"code": "P-401", "name": "排水泵线束", "unit": "条"},
+    {"code": "P-501", "name": "进水压力阀", "unit": "个"},
+    {"code": "P-601", "name": "显示控制板", "unit": "块"},
+    {"code": "P-801", "name": "耐低温排水管", "unit": "根"},
+    {"code": "P-802", "name": "管卡套件", "unit": "套"}
+  ],
+  "bulletins": [
+    {
+      "bulletin_id": "B-13",
+      "parts": [
+        {"code": "P-101", "quantity": 1},
+        {"code": "P-102", "quantity": 1}
+      ]
+    },
+    {
+      "bulletin_id": "B-18",
+      "parts": [
+        {"code": "P-201", "quantity": 1},
+        {"code": "P-202", "quantity": 1}
+      ]
+    },
+    {
+      "bulletin_id": "B-31",
+      "parts": [
+        {"code": "P-301", "quantity": 1}
+      ]
+    },
+    {
+      "bulletin_id": "B-44",
+      "parts": [
+        {"code": "P-401", "quantity": 1}
+      ]
+    },
+    {
+      "bulletin_id": "B-27",
+      "parts": [
+        {"code": "P-501", "quantity": 1}
+      ]
+    },
+    {
+      "bulletin_id": "B-61",
+      "parts": [
+        {"code": "P-601", "quantity": 1}
+      ]
+    },
+    {
+      "bulletin_id": "B-86",
+      "parts": [
+        {"code": "P-801", "quantity": 1},
+        {"code": "P-802", "quantity": 2}
+      ]
+    }
+  ]
+}

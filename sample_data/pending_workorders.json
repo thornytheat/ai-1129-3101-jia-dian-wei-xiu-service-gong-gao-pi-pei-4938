@@ -1,0 +1,82 @@
+[
+  {
+    "dispatch_id": "WO-2401",
+    "urgent": true,
+    "request": {
+      "text": "XW-71 排水 水泵",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "model": "XW-71",
+        "serial": 10820,
+        "faults": ["排水", "异响"],
+        "excluded": ["进水"],
+        "onsite": true
+      }
+    }
+  },
+  {
+    "dispatch_id": "WO-2402",
+    "urgent": false,
+    "request": {
+      "text": "XW-71 排水 异响 叶轮",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "model": "XW-71",
+        "serial": 10820,
+        "faults": ["排水", "异响"],
+        "excluded": ["进水"],
+        "onsite": true
+      }
+    }
+  },
+  {
+    "dispatch_id": "WO-2403",
+    "urgent": false,
+    "request": {
+      "text": "XW-71 排水",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "model": "XW-71",
+        "serial": 10820,
+        "faults": ["排水"],
+        "excluded": [],
+        "onsite": false
+      }
+    }
+  },
+  {
+    "dispatch_id": "WO-2404",
+    "urgent": false,
+    "request": {
+      "text": "XW-99 无法启动",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "model": "XW-99",
+        "serial": 10820,
+        "faults": ["启动"],
+        "excluded": [],
+        "onsite": true
+      }
+    }
+  },
+  {
+    "dispatch_id": "WO-2405",
+    "urgent": false,
+    "request": {
+      "text": "XW-72 排水 水泵 线束",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "model": "XW-72",
+        "serial": 12000,
+        "faults": ["排水"],
+        "excluded": [],
+        "onsite": true
+      }
+    }
+  }
+]
