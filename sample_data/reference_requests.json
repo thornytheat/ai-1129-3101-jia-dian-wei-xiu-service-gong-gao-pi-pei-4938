@@ -1,0 +1,67 @@
+[
+  {
+    "key": "primary",
+    "label": "排水告警",
+    "judgments": {
+      "B-13": 3,
+      "B-18": 2
+    },
+    "request": {
+      "text": "XW-71 排水 水泵",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "model": "XW-71",
+        "serial": 10820,
+        "faults": [
+          "排水",
+          "异响"
+        ],
+        "excluded": [
+          "进水"
+        ],
+        "onsite": true
+      }
+    }
+  },
+  {
+    "key": "secondary",
+    "label": "无上门授权",
+    "judgments": {
+      "B-18": 3
+    },
+    "request": {
+      "text": "XW-71 排水",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "model": "XW-71",
+        "serial": 10820,
+        "faults": [
+          "排水"
+        ],
+        "excluded": [],
+        "onsite": false
+      }
+    }
+  },
+  {
+    "key": "exception",
+    "label": "未知型号",
+    "judgments": {},
+    "request": {
+      "text": "XW-99 无法启动",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "model": "XW-99",
+        "serial": 10820,
+        "faults": [
+          "启动"
+        ],
+        "excluded": [],
+        "onsite": true
+      }
+    }
+  }
+]

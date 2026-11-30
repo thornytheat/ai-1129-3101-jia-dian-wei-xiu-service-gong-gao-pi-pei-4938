@@ -1,0 +1,374 @@
+[
+  {
+    "id": "B-13",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "排水叶轮异响技术公告",
+    "index_text": "排水 水泵 叶轮 异响 XW-71",
+    "group": "动力组",
+    "facts": {
+      "models": [
+        "XW-71"
+      ],
+      "first": 10500,
+      "last": 10900,
+      "required": [
+        "排水",
+        "异响"
+      ],
+      "contradicts": [
+        "进水"
+      ],
+      "visit": true,
+      "severity": 4,
+      "minutes": 42
+    }
+  },
+  {
+    "id": "B-18",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "排水滤网客户清理指引",
+    "index_text": "排水 水泵 滤网 XW-71",
+    "group": "客服部",
+    "facts": {
+      "models": [
+        "XW-71",
+        "XW-72"
+      ],
+      "first": 9000,
+      "last": 16000,
+      "required": [
+        "排水"
+      ],
+      "contradicts": [],
+      "visit": false,
+      "severity": 2,
+      "minutes": 18
+    }
+  },
+  {
+    "id": "B-31",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "泵口位置复核公告",
+    "index_text": "排水 止回阀 XW-71",
+    "group": "动力组",
+    "facts": {
+      "models": [
+        "XW-71"
+      ],
+      "first": 10821,
+      "last": 11500,
+      "required": [
+        "排水"
+      ],
+      "contradicts": [],
+      "visit": true,
+      "severity": 3,
+      "minutes": 32
+    }
+  },
+  {
+    "id": "B-27",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "进水压力异常公告",
+    "index_text": "进水 排水 水位 XW-71",
+    "group": "供水组",
+    "facts": {
+      "models": [
+        "XW-71"
+      ],
+      "first": 10000,
+      "last": 14000,
+      "required": [
+        "进水"
+      ],
+      "contradicts": [
+        "排水"
+      ],
+      "visit": true,
+      "severity": 3,
+      "minutes": 30
+    }
+  },
+  {
+    "id": "B-44",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "排水泵线束复接",
+    "index_text": "排水 水泵 XW-72",
+    "group": "动力组",
+    "facts": {
+      "models": [
+        "XW-72"
+      ],
+      "first": 10800,
+      "last": 13000,
+      "required": [
+        "排水"
+      ],
+      "contradicts": [],
+      "visit": true,
+      "severity": 4,
+      "minutes": 35
+    }
+  },
+  {
+    "id": "B-58",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "海外机型进水故障公告",
+    "index_text": "进水 XW-71",
+    "group": "区域售后",
+    "facts": {
+      "models": [
+        "XW-71S"
+      ],
+      "first": 1000,
+      "last": 22000,
+      "required": [
+        "进水"
+      ],
+      "contradicts": [],
+      "visit": true,
+      "severity": 3,
+      "minutes": 40
+    }
+  },
+  {
+    "id": "B-61",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "显示模块通电自检",
+    "index_text": "启动 黑屏 XW-71",
+    "group": "电控组",
+    "facts": {
+      "models": [
+        "XW-71"
+      ],
+      "first": 9000,
+      "last": 15000,
+      "required": [
+        "启动"
+      ],
+      "contradicts": [],
+      "visit": false,
+      "severity": 1,
+      "minutes": 12
+    }
+  },
+  {
+    "id": "B-86",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "低温排水管硬化",
+    "index_text": "低温 排水 冻结 XW-71",
+    "group": "结构组",
+    "facts": {
+      "models": [
+        "XW-71"
+      ],
+      "first": 9900,
+      "last": 11000,
+      "required": [
+        "排水",
+        "低温"
+      ],
+      "contradicts": [],
+      "visit": true,
+      "severity": 4,
+      "minutes": 75
+    }
+  },
+  {
+    "id": "B-13",
+    "revision": 2,
+    "published_at": "2026-11-29T13:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "排水叶轮异响技术公告 · 午后修订",
+    "index_text": "排水 水泵 叶轮 异响 XW-71",
+    "group": "动力组",
+    "facts": {
+      "models": [
+        "XW-71"
+      ],
+      "first": 10500,
+      "last": 10900,
+      "required": [
+        "排水",
+        "异响"
+      ],
+      "contradicts": [
+        "进水"
+      ],
+      "visit": true,
+      "severity": 4,
+      "minutes": 42
+    },
+    "future_fixture": true
+  },
+  {
+    "id": "B-13-REVIEW",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "排水叶轮异响技术公告",
+    "index_text": "排水 水泵 叶轮 异响 XW-71",
+    "group": "动力组",
+    "facts": {
+      "models": null,
+      "first": 10500,
+      "last": 10900,
+      "required": [
+        "排水",
+        "异响"
+      ],
+      "contradicts": [
+        "进水"
+      ],
+      "visit": true,
+      "severity": 4,
+      "minutes": 42
+    }
+  },
+  {
+    "id": "B-13-CONFLICT",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "排水叶轮异响技术公告",
+    "index_text": "排水 水泵 叶轮 异响 XW-71",
+    "group": "动力组",
+    "facts": {
+      "models": [
+        "XW-71"
+      ],
+      "first": 10500,
+      "last": 10900,
+      "required": [
+        "排水",
+        "异响"
+      ],
+      "contradicts": [
+        "进水"
+      ],
+      "visit": true,
+      "severity": 4,
+      "minutes": 42
+    }
+  },
+  {
+    "id": "B-13-CONFLICT",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "排水叶轮异响技术公告 · 冲突回执",
+    "index_text": "排水 水泵 叶轮 异响 XW-71",
+    "group": "动力组",
+    "facts": {
+      "models": [
+        "XW-71"
+      ],
+      "first": 10500,
+      "last": 10900,
+      "required": [
+        "排水",
+        "异响"
+      ],
+      "contradicts": [
+        "进水"
+      ],
+      "visit": true,
+      "severity": 4,
+      "minutes": 42
+    }
+  },
+  {
+    "id": "B-13",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "排水叶轮异响技术公告",
+    "index_text": "排水 水泵 叶轮 异响 XW-71",
+    "group": "动力组",
+    "facts": {
+      "models": [
+        "XW-71"
+      ],
+      "first": 10500,
+      "last": 10900,
+      "required": [
+        "排水",
+        "异响"
+      ],
+      "contradicts": [
+        "进水"
+      ],
+      "visit": true,
+      "severity": 4,
+      "minutes": 42
+    }
+  },
+  {
+    "id": "B-86",
+    "revision": 1,
+    "published_at": "2026-10-21T09:00:00+08:00",
+    "effective_from": "2026-10-21T09:00:00+08:00",
+    "effective_to": "2026-11-20T08:00:00+08:00",
+    "status": "live",
+    "title": "低温排水管硬化 · 初次登记",
+    "index_text": "低温 排水 冻结 XW-71",
+    "group": "结构组",
+    "facts": {
+      "models": [
+        "XW-71"
+      ],
+      "first": 9900,
+      "last": 11000,
+      "required": [
+        "排水",
+        "低温"
+      ],
+      "contradicts": [],
+      "visit": true,
+      "severity": 4,
+      "minutes": 75
+    }
+  }
+]
